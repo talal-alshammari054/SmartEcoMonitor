@@ -1,1 +1,3 @@
 # SmartEcoMonitor
+An AI-powered environmental monitoring website for Saudi nature reserves.
+University project – Imam Mohammad Ibn Saud Islamic University.
